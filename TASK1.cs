@@ -1,0 +1,17 @@
+﻿Console.WriteLine("Islam's Carpet Cleaning Service");
+Console.WriteLine("Enter the number of small carpets:");
+int num_small = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("Enter the number of large carpets:");
+int num_large = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine($"the number of small carpets: {num_small}");
+Console.WriteLine($"the number of large carpets: {num_large}");
+Console.WriteLine($"Price per small carpet: ${25:C}");
+Console.WriteLine($"Price per large carpet: ${35:C}");
+double cost = (num_small * 25) + (num_large * 35);
+Console.WriteLine($"cost: ${cost:C}");
+double tax = cost / 100 * 6;
+Console.WriteLine($"tax: ${tax:C}");
+double total = cost + tax;
+Console.WriteLine("===================================");
+Console.WriteLine($"total estimate: ${total:C}");
+Console.WriteLine("This estimate is valid for 30 days");
